@@ -1,3 +1,1 @@
 # designed
-# Tested
-# debuged
