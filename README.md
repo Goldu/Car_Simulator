@@ -1,4 +1,2 @@
 # designed
 # debugeeed
-# debuged
-# designed
